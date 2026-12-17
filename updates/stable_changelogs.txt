@@ -1,4 +1,5 @@
-• Support native PDF rendering for Android 5+
-• Share content to ai (claude, openai, gemini, perplexity)
-• Fixed some calculation bugs in attendance page
-• Fixed google login dialog not showing in some OEM (HyperOS specific versions)
+• Added support for Android 17 QPR2 (17.2)
+• Added support for viewing .ipynb (jupyter files)
+• Fixed some text overflow issues
+• Fixed monochrome app icon issue
+• Updated all the dependencies including AGP to 9.5.3
